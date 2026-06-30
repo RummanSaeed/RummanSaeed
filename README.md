@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Rumman Saeed 👋
 
-<!--
-**RummanSaeed/RummanSaeed** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineer specializing in Full-Stack and AI-driven application development.
 
-Here are some ideas to get you started:
+## Technologies
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 JavaScript | TypeScript | Python | C++
+
+🌐 React.js | Next.js | Node.js | Express.js | FastAPI
+
+🗄️ PostgreSQL | MySQL
+
+🤖 Machine Learning | Data Analysis | Scikit-learn | NumPy | Pandas
+
+⚙️ Git | GitHub | Postman | AWS | Vercel
+
+## Areas of Interest
+- Full-Stack Development
+- Artificial Intelligence
+- Machine Learning
+- REST API Development
+- Scalable Software Systems
+
+📫 Email: rummankhokhar26@gmail.com
+
+🔗 LinkedIn:
+linkedin.com/in/rumman-saeed26
